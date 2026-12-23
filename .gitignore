@@ -1,3 +1,6 @@
 #  Repositories that managed by West shall be ignored.
 /libs/submodule1
 /libs/submodule2
+
+*.pyc
+__pycache__
