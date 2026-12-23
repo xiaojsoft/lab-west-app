@@ -1,0 +1,14 @@
+manifest:
+  self:
+    path: app
+
+  projects:
+    - name: systemc
+      url: https://github.com/xiaojsoft/systemc
+      path: frameworks/systemc
+      revision: 3.0.3
+
+    - name: ex9c_submodule1
+      url: https://github.com/xiaojsoft/lab-west-app-submodule1
+      path: app/libs/submodule1
+      revision: master
