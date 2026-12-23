@@ -1,14 +1,26 @@
 manifest:
   self:
-    path: app
+    path: models
+    west-commands: west-commands.yml
 
   projects:
     - name: systemc
-      url: https://github.com/xiaojsoft/systemc
+      url: https://github.com/accellera-official/systemc
       path: frameworks/systemc
       revision: 3.0.3
 
-    - name: ex9c_submodule1
+    - name: lua
+      url: https://github.com/lua/lua
+      path: frameworks/lua
+      revision: v5.3.6
+
+    - name: sol2
+      url: https://github.com/ThePhD/sol2
+      path: frameworks/sol2
+      revision: v2.20.6
+
+    - name: sub_model1
       url: https://github.com/xiaojsoft/lab-west-app-submodule1
-      path: app/libs/submodule1
+      path: models/libs/submodule1
       revision: master
+      import: true
