@@ -24,3 +24,11 @@ manifest:
       path: models/libs/submodule1
       revision: master
       import: true
+
+    #  Optional project(s).
+    - name: docs
+      url: https://github.com/xiaojsoft/lab-west-doc
+      path: documents
+      revision: master
+      groups:
+        - optional
